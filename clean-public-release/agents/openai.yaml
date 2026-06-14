@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clean Public Release"
+  short_description: "Prepare repo for public release with clean history"
+  default_prompt: "Use $clean-public-release to prepare this repository for public sharing."
